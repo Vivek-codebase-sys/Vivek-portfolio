@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin | Vivek Portfolio</title><link rel="stylesheet" href="admin.css"></head>
+<body><main class="wrap">
+  <a class="back" href="index.html">← View portfolio</a>
+  <section class="panel">
+    <p class="eyebrow">PRIVATE AREA</p><h1>Portfolio Admin</h1><p class="muted">Sign in to manage your public portfolio content.</p>
+    <div id="loginBox"><label for="email">Email</label><input id="email" type="email" autocomplete="username" placeholder="Your admin email"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" placeholder="Password"><button id="loginBtn" type="button">Sign in</button></div>
+    <div id="dashboard" hidden>
+      <div class="bar"><strong id="signedInAs"></strong><button class="secondary" id="logoutBtn">Sign out</button></div>
+      <h2>Profile</h2><label>Display name</label><input id="pName"><label>Headline</label><input id="pHeadline" placeholder="Aspiring Software Developer"><label>Short intro</label><textarea id="pAbout" rows="3"></textarea><label>Education/details line</label><input id="pEducation"><label>Email (public)</label><input id="pEmail" type="email"><label>GitHub URL</label><input id="pGithub"><label>LinkedIn URL</label><input id="pLinkedin"><label>Resume URL (optional)</label><input id="pResume" type="url" placeholder="https://..."><button id="saveProfile">Save profile</button>
+      <hr><h2>Add a skill</h2><div class="inline"><input id="skillName" placeholder="e.g. C Programming"><button id="addSkill">Add skill</button></div><div id="skillsItems" class="items"></div>
+      <hr><h2>Add a project</h2><label>Project title</label><input id="projectTitle"><label>Description</label><textarea id="projectDescription" rows="3"></textarea><label>Project link (optional)</label><input id="projectLink" type="url" placeholder="https://..."><label>Image URL (optional)</label><input id="projectImage" type="url" placeholder="https://..."><label>Technologies (comma separated)</label><input id="projectTech" placeholder="HTML, CSS, JavaScript"><button id="addProject">Add project</button><div id="projectItems" class="items"></div>
+      <hr><h2>Add a certificate</h2><label>Certificate title</label><input id="certTitle"><label>Issuing platform</label><input id="certIssuer"><label>Certificate URL (optional)</label><input id="certLink" type="url" placeholder="https://..."><label>Certificate image URL (optional)</label><input id="certImage" type="url" placeholder="https://..."><label>Additional details (optional)</label><textarea id="certDetail" rows="2"></textarea><button id="addCertificate">Add certificate</button><div id="certificateItems" class="items"></div>
+      <p class="hint">Changes are saved to Firebase and displayed on the public portfolio. You can add and remove items here. Keep public links limited to information you want visitors to see.</p>
+    </div>
+    <p id="message" role="status" aria-live="polite"></p>
+  </section>
+</main><script type="module" src="admin.js"></script></body></html>
